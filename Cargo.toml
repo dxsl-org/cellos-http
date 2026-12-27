@@ -1,0 +1,16 @@
+[package]
+name = "cellos-http"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+authors = ["DXSL"]
+description = "Pure Safe-Rust no_std HTTP/1.1 request/response framing, streaming chunked/content-length bodies, and JSON helpers"
+repository = "https://github.com/dxsl-org/cellos-http"
+readme = "README.md"
+keywords = ["no-std", "http", "embedded", "chunked", "json"]
+categories = ["no-std", "network-programming", "web-programming::http-client"]
+
+[dependencies]
+serde_json = { version = "1", default-features = false, features = ["alloc"] }
+httparse = { version = "1", default-features = false }
+embedded-io = { version = "0.7", default-features = false }
